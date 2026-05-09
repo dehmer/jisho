@@ -26,7 +26,7 @@ const normalizations = [
   normalizeStrokes,
   filterReading,
   flattenMeaning,
-  filterRadical,
+  filterRadical, // only use classical kanji number
   normalizeRadicalName
 ]
 
