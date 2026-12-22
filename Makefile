@@ -16,6 +16,7 @@ $(SCRIPT): \
 	pg/table/kanji_meaning.sql pg/data/kanji_meaning.sql \
 	pg/table/kanji_reading.sql \
 	pg/view/kanji_joyo.sql \
+	pg/view/kanji_jinmeiyo.sql \
 	pg/view/kanji_yomi.sql \
 	pg/post/tag_joyo.sql \
   pg/post/tag_jinmeiyo.sql \
@@ -40,6 +41,7 @@ $(SCRIPT): \
 	pg/table/krad.sql pg/data/krad.sql \
 	pg/table/deck.sql pg/data/deck.sql \
 	pg/table/stroke.sql pg/data/stroke.sql \
+	pg/table/kana.sql pg/post/kana.sql \
 	pg/view/headword_bookmark.sql \
 	pg/view/kanji_bookmark.sql \
 	pg/view/headword_common.sql \
