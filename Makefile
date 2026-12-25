@@ -34,23 +34,11 @@ $(SCRIPT): \
 	pg/table/headword_tag.sql pg/data/headword_tag.sql \
 	pg/table/meaning.sql pg/data/meaning.sql \
 	pg/table/meaning_tag.sql pg/data/meaning_tag.sql \
-	pg/view/headword_hidden.sql pg/post/headword_hidden.sql \
-	pg/view/headword_kana_only.sql pg/post/headword_kana_only.sql \
-	pg/view/restricted_kanji_reading.sql pg/post/headword_restricted.sql \
-	pg/table/headword.sql \
 	pg/table/krad.sql pg/data/krad.sql \
 	pg/table/deck.sql pg/data/deck.sql \
 	pg/table/stroke.sql pg/data/stroke.sql \
 	pg/table/kana.sql pg/post/kana.sql \
-	pg/view/headword_bookmark.sql \
-	pg/view/kanji_bookmark.sql \
-	pg/view/headword_common.sql \
-	pg/view/vocabulary_by_kanji.sql \
-	pg/view/kanji_by_component.sql \
-	pg/view/kanji_info.sql \
-	pg/view/kanji_flashcard.sql \
-	pg/view/meanings_ger.sql \
-	pg/view/headword_by_kanken.sql
+	pg/view/kanji_info.sql
 	cat $^ > $@
 
 pg/data/kanji.sql \
