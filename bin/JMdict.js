@@ -20,7 +20,20 @@ const raw = parser
 
 const entries = raw.map(normalize)
 
+const initial = {
+  headword_reading: [],
+  headword_kanji: [],
+  headword_tag: [],
+  meaning: [],
+  meaning_tag: []
+}
+
 const data = entries.reduce((acc, { sequence, ...entry}) => {
+
+  // Individual headword (reading, kanji) entries
+  // are 0-index (`idx`) with readings coming first.
+  // Order carries meaning: preferred reading/kanji forms come first.
+
   entry.headword.reduce((acc, [type, ...headword], idx) => {
     // Split reading and kanji into separate staging areas.
 
@@ -53,7 +66,7 @@ const data = entries.reduce((acc, { sequence, ...entry}) => {
   }, acc)
 
   return acc
-}, { headword_reading: [], headword_kanji: [], headword_tag: [], meaning: [], meaning_tag: [] })
+}, initial)
 
 
 const headword_reading = () => [

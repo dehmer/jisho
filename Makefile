@@ -19,7 +19,7 @@ $(SCRIPT): \
 	pg/view/kanji_jinmeiyo.sql \
 	pg/view/kanji_yomi.sql \
 	pg/post/tag_joyo.sql \
-  pg/post/tag_jinmeiyo.sql \
+	pg/post/tag_jinmeiyo.sql \
 	pg/view/kanji_kunyomi.sql pg/view/kanji_onyomi.sql \
 	pg/table/kanken_reading.sql pg/post/kanji_reading.sql pg/post/kanken_reading_10.sql pg/post/kanken_reading.sql \
 	pg/post/kanken_reference.sql \
@@ -50,7 +50,9 @@ $(SCRIPT): \
 	pg/view/kanji_info.sql \
 	pg/view/kanji_flashcard.sql \
 	pg/view/meanings_ger.sql \
-	pg/view/headword_by_kanken.sql
+	pg/view/headword_by_kanken.sql \
+	pg/table/accent_raw.sql pg/data/accent_raw.sql \
+	pg/table/audio.sql pg/table/anki_audio.sql pg/data/audio.sql pg/data/anki_audio.sql
 	cat $^ > $@
 
 pg/data/kanji.sql \
@@ -87,6 +89,12 @@ pg/data/kanken.sql:
 
 pg/data/stroke.sql:
 	bin/stroke.js
+
+pg/data/accent_raw.sql:
+	bin/accent_raw.js
+
+pg/data/audio.sql:
+	bin/audio.js
 
 .PHONY: clean
 clean:

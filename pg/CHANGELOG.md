@@ -1,4 +1,7 @@
 # Changelog
+## v0.14.0 (December 22 2026)
+* Pitch accent for around 120,000 headword entries
+
 ## v0.13.0 (June 21 2026)
 * Don't parse tag values from kanjidic2.xml to preserve exact codepoint/lookup values
 * New view `kanji_jinmeiyo` (grade 9 and 10)
