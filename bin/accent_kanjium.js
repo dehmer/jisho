@@ -11,13 +11,11 @@ const lines = readFileSync(filename, 'utf8')
   .filter(line => line)
   .map(normalizeLine)
 
-// console.log(JSON.stringify(lines, null, 2))
-
 const content =	[
-  '\\COPY accent_raw FROM STDIN',
+  '\\COPY accent_kanjium FROM STDIN',
   ...lines.map(xs => xs.join('\t')),
   '\\.',
   ''
 ].join('\n')
 
-writeFileSync(`pg/data/accent_raw.sql`, content)
+writeFileSync(`pg/data/accent_kanjium.sql`, content)
