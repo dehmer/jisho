@@ -40,7 +40,8 @@ $(SCRIPT): \
 	pg/table/kana.sql pg/post/kana.sql \
 	pg/view/kanji_info.sql \
 	pg/table/accent_kanjium.sql pg/data/accent_kanjium.sql \
-	pg/table/audio.sql pg/data/audio.sql pg/view/headword_audio.sql
+	pg/table/audio.sql pg/data/audio.sql pg/view/headword_audio.sql \
+	pg/table/recording.sql
 	cat $^ > $@
 
 pg/data/kanji.sql \
