@@ -3,7 +3,7 @@
 -- General audio: headwords/readings, sentences, recordings.
 --
 CREATE TABLE audio (
-    audio_uuid uuid PRIMARY KEY,
+    uuid uuid PRIMARY KEY,
     source text, -- anki deck, recording or other
     "type" text, -- word or sentence
     surface_txt text NOT NULL,
